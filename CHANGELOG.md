@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.17.1](https://github.com/ernter4/crates/compare/v0.17.0...v0.17.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* removed unnecessary dependency ([ed80f21](https://github.com/ernter4/crates/commit/ed80f212b521bdb301c87e7256e4f813162aff67))
+
 ## [0.17.0](https://github.com/ernter4/crates/compare/v0.16.0...v0.17.0) (2026-11-14)
 
 
