@@ -21,5 +21,4 @@ dev = [
 ]
 test = [
     "pytest>=9.2.0",
-    "gurobipy>=13.0.3",
 ]
