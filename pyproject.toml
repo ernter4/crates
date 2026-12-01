@@ -9,7 +9,7 @@ dependencies = [
     "fastapi[standard]==0.163.0",
     "pydantic[email]==2.14.3",
     "python-dotenv==1.2.4",
-    "schwifty==2026.11.2",
+    "schwifty==2026.11.4",
     "sqlalchemy==2.0.52",
     "sqlmodel==0.0.50",
     "uvicorn==0.54.0",
